@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    background: #1e293b;
+    border-bottom: 2px solid #eab308;
+}
+
+header h1 {
+    color: #facc15;
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 35px 15px;
+}
+
+.game-section, .panel {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #0005;
+}
+
+h2 {
+    color: #facc15;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.maze {
+    display: grid;
+    grid-template-columns: repeat(6, 55px);
+    gap: 5px;
+    justify-content: center;
+}
+
+.cell {
+    width: 55px;
+    height: 55px;
+    background: #e2e8f0;
+    color: #111827;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+.wall {
+    background: #475569;
+}
+
+.path {
+    background: #22c55e;
+}
+
+.visited {
+    background: #93c5fd;
+}
+
+.current {
+    background: #facc15;
+    transform: scale(1.06);
+}
+
+.legend {
+    text-align: center;
+    margin-top: 20px;
+    color: #cbd5e1;
+}
+
+.panel {
+    width: 330px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #eab308;
+    color: #111827;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #facc15;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.info {
+    background: #111827;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 9px;
+    overflow-wrap: anywhere;
+}
+
+.info h3, .stats h3 {
+    color: #facc15;
+    margin-bottom: 10px;
+}
+
+.info p {
+    color: #cbd5e1;
+    margin: 5px 0;
+}
+
+#stack {
+    color: #86efac;
+    line-height: 1.8;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin-top: 15px;
+    background: #111827;
+    padding: 15px;
+    border-radius: 9px;
+}
+
+.stats p {
+    font-size: 23px;
+    color: #86efac;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+}
