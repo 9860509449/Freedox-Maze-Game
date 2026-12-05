@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freedox - Free the Spider</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🕷️ FREEDOX</h1>
+    <p>FREE THE SPIDER | Stack • DFS • Backtracking</p>
+</header>
+
+<main class="container">
+
+    <section class="game-section">
+        <h2>Spider Escape Maze</h2>
+        <div id="maze" class="maze"></div>
+        <div class="legend">
+            🕷️ Spider &nbsp; ⬛ Wall &nbsp; 🏁 Exit &nbsp; 🟩 Path
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Game Controls</h2>
+
+        <button id="startBtn" onclick="startGame()">▶ Start DFS</button>
+        <button id="resetBtn" onclick="resetGame()">↻ Reset Game</button>
+
+        <div class="info">
+            <h3>Game Status</h3>
+            <p id="status">Spider is trapped! Find the exit.</p>
+        </div>
+
+        <div class="info">
+            <h3>Stack (LIFO)</h3>
+            <div id="stack">Empty</div>
+        </div>
+
+        <div class="stats">
+            <div>
+                <h3>Moves</h3>
+                <p id="moves">0</p>
+            </div>
+            <div>
+                <h3>Backtracks</h3>
+                <p id="backtracks">0</p>
+            </div>
+        </div>
+
+        <div class="info">
+            <h3>Algorithm</h3>
+            <p>Depth First Search (DFS)</p>
+            <p>Data Structure: Stack</p>
+            <p>Technique: Backtracking</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Data Structures Project | Freedox Game</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
